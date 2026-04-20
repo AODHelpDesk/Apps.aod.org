@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content="0; url=https://m365.cloud.microsoft/apps?realm=aod.org" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="canonical" href="https://m365.cloud.microsoft/apps?realm=aod.org" />
+    <title>Redirecting…</title>
+    <script>
+      // JS redirect (usually faster/cleaner than meta refresh)
+      window.location.replace("https://m365.cloud.microsoft/apps?realm=aod.org");
+    </script>
+  </head>
+  <body>
+    <p>If you are not redirected, <a href="https://m365.cloud.microsoft/apps?realm=aod.org" title="Go to My Apps">Click here</a>.</p>
+  </body>
+</html>
